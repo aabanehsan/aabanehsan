@@ -1,0 +1,36 @@
+# Portfolio pipeline
+
+Year plan: Nov 24 2026 to Nov 24 2027. Target about 80 public repos, roughly 70% cyber and 30% software engineering, anchored by 5 flagships. Updated at the start and end of every run.
+
+## Flagships
+
+| # | Repo | Milestone now | Next milestone | Last touched | Status |
+|---|---|---|---|---|---|
+| 1 | promptprobe | v0.4 reporting (OWASP 2026 mapping left) | v0.5 multi-turn strategies, RAG poisoning tests | 2026-12-08 | in progress |
+| 2 | redvblue-lab | v0.1 scoring engine shipped | v0.2 Linux scenario pack (internal-only compose) | 2026-12-09 | in progress |
+| 3 | iam-pathfinder | not started | v0.1 policy parser and permission graph | - | waiting for repo |
+| 4 | detectlab | not started | v0.1 Sigma-style rule engine over JSON logs | - | waiting for repo |
+| 5 | breachlaw-atlas | not started | v0.1 dataset schema and first 10 states, sourced | - | waiting for repo |
+
+Core repos: grc-mapper (empty, needs first commit), security-notes- (empty), recruitly (v1.0 shipped, maintenance only). cyber-law-notes has its own monthly task.
+
+## Monthly small projects
+
+| Month | Repo | Category | Description | Status |
+|---|---|---|---|---|
+| 2026-12 | jwt-inspector | cyber | Decode JWTs and flag weak algorithms, missing claims and risky settings | waiting for repo |
+| 2026-12 | header-audit | cyber | Audit CORS, CSP and other security headers from a URL or saved response | waiting for repo |
+| 2026-12 | dockerfile-lint | cyber | Dockerfile security linter (root user, latest tags, secrets in layers) | waiting for repo |
+| 2026-12 | tf-aws-lint | cyber | Terraform misconfiguration linter for common AWS resources | waiting for repo |
+| 2026-12 | linkloop | swe | URL shortener in Go with click analytics, rate limiting and safe redirects | waiting for repo |
+| 2026-12 | study-planner | swe | Next.js study planner with auth and per-user data | waiting for repo |
+
+## Counts toward 80
+
+| | Cyber | SWE | Total |
+|---|---|---|---|
+| Shipped new small repos | 0 | 0 | 0 |
+| Flagships with content (promptprobe, redvblue-lab) | 2 | 0 | 2 |
+| Existing before the plan (recruitly) | 0 | 1 | 1 |
+
+Running total: 3 of 80. Target split 70/30.

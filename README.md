@@ -27,7 +27,7 @@ I like breaking things and then figuring out how to explain the risk to the peop
 |---|---|---|
 | **[promptprobe](https://github.com/aabanehsan/promptprobe)** | Canary-based prompt injection testing for LLM apps, with CI gating and HTML reports | Python, httpx |
 | **[grc-mapper](https://github.com/aabanehsan/grc-mapper)** | Maps security findings to NIST CSF 2.0, ISO 27001 and SOC 2 controls | Python |
-| **[redvblue-lab](https://github.com/aabanehsan/redvblue-lab)** | Docker lab for red vs blue rounds: weak services, hardening playbooks, scoring | Docker, Ansible |
+| **[redvblue-lab](https://github.com/aabanehsan/redvblue-lab)** | Open-source red vs blue range, early stage: the scoring engine is done, scenario packs are next | Python |
 | **[vulnscan](https://github.com/aabanehsan/vulnscan)** | Multi-stage web vulnerability scanner for OWASP Top 10 issues | Python, Flask |
 | **[security-notes](https://github.com/aabanehsan/security-notes)** | Pentest methodology, cheatsheets and report templates | MkDocs |
 | **[recruitly](https://github.com/aabanehsan/recruitly)** | Recruiting tracker for student orgs | Python |
