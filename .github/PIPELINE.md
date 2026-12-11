@@ -6,7 +6,7 @@ Year plan: Nov 24 2026 to Nov 24 2027. Target about 80 public repos, roughly 70%
 
 | # | Repo | Milestone now | Next milestone | Last touched | Status |
 |---|---|---|---|---|---|
-| 1 | promptprobe | v0.4 reporting (OWASP 2026 mapping left) | v0.5 multi-turn strategies, RAG poisoning tests | 2026-12-08 | in progress |
+| 1 | promptprobe | v0.4 reporting (only Agentic Top 10 mapping left) | v0.5 multi-turn strategies, RAG poisoning tests | 2026-12-10 | in progress |
 | 2 | redvblue-lab | v0.1 scoring engine shipped | v0.2 Linux scenario pack (internal-only compose) | 2026-12-09 | in progress |
 | 3 | iam-pathfinder | not started | v0.1 policy parser and permission graph | - | waiting for repo |
 | 4 | detectlab | not started | v0.1 Sigma-style rule engine over JSON logs | - | waiting for repo |
