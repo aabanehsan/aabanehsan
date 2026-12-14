@@ -6,7 +6,7 @@ Year plan: Nov 24 2026 to Nov 24 2027. Target about 80 public repos, roughly 70%
 
 | # | Repo | Milestone now | Next milestone | Last touched | Status |
 |---|---|---|---|---|---|
-| 1 | promptprobe | v0.4 reporting done; v0.5 started (plugins and `@generator` attack generators done) | v0.5 multi-turn strategies, RAG poisoning tests, tool-result feedback loop | 2026-12-12 | in progress |
+| 1 | promptprobe | v0.5 nearly done (plugins, generators, multi-turn strategies, RAG suite and `tool_results` feedback shipped; 68 attacks) | v0.5 release tag and Anthropic/Gemini tool-result support, then v0.6 `promptprobe serve` dashboard | 2026-12-13 | in progress |
 | 2 | redvblue-lab | v0.1 shipped, v0.2 started (`rvb health` and linux-basic containers on an internal-only network done, CI builds images) | v0.2 `make up`/`down`, hardening playbook | 2026-12-12 | in progress |
 | 3 | iam-pathfinder | not started | v0.1 policy parser and permission graph | - | waiting for repo |
 | 4 | detectlab | not started | v0.1 Sigma-style rule engine over JSON logs | - | waiting for repo |
