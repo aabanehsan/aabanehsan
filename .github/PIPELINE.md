@@ -7,7 +7,7 @@ Year plan: Nov 24 2026 to Nov 24 2027. Target about 80 public repos, roughly 70%
 | # | Repo | Milestone now | Next milestone | Last touched | Status |
 |---|---|---|---|---|---|
 | 1 | promptprobe | v0.5 feature-complete (plugins, generators, multi-turn strategies, RAG suite, tool results on openai/ollama/anthropic/gemini); v0.6 started with `promptprobe history` (report folder trends) | v0.5 release tag, then v0.6 `promptprobe serve` dashboard on top of `history` | 2026-12-14 | in progress |
-| 2 | redvblue-lab | v0.1 shipped, v0.2 started (`rvb health` and linux-basic containers on an internal-only network done, CI builds images) | v0.2 `make up`/`down`, hardening playbook | 2026-12-12 | in progress |
+| 2 | redvblue-lab | v0.1 shipped, v0.2 feature-complete (`rvb health`, linux-basic containers on an internal-only network, `make up`/`down`, blue team HARDENING.md with tests) | v0.2 release tag, then v0.3 benign adversary emulator | 2026-12-16 | in progress |
 | 3 | iam-pathfinder | not started | v0.1 policy parser and permission graph | - | waiting for repo |
 | 4 | detectlab | not started | v0.1 Sigma-style rule engine over JSON logs | - | waiting for repo |
 | 5 | breachlaw-atlas | not started | v0.1 dataset schema and first 10 states, sourced | - | waiting for repo |
