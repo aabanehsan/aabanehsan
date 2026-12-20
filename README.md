@@ -11,7 +11,7 @@ Hey, I'm Aaban. I work in Cloud Defense on the Information Security team at Stat
 I like breaking things and then figuring out how to explain the risk to the people who have to fix it. Most of what I build sits in that space: cloud and AI security, offensive tooling, and mapping technical findings to real controls.
 
 - ☁️ Cloud Defense, Information Security @ **State Farm** (prev. GRC and Penetration Testing Intern)
-- 🎯 Built **[promptprobe](https://github.com/aabanehsan/promptprobe)**, a prompt injection testing CLI for LLM apps (39 attacks, OWASP LLM Top 10 mapped)
+- 🎯 Built **[promptprobe](https://github.com/aabanehsan/promptprobe)**, an LLM red-teaming CLI (68 attacks across 9 categories, multi-turn strategies, tool-abuse and RAG poisoning tests, a local results dashboard, OWASP mapped)
 - ⚔️ Running a **red vs blue lab** with friends: harden Linux boxes, attack them, catch the attacker live
 - 📦 Hack The Box every week with State Farm's internal hack club
 - 🎓 UT Austin, B.S. Informatics '28
@@ -25,9 +25,9 @@ I like breaking things and then figuring out how to explain the risk to the peop
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[promptprobe](https://github.com/aabanehsan/promptprobe)** | Canary-based prompt injection testing for LLM apps, with CI gating and HTML reports | Python, httpx |
+| **[promptprobe](https://github.com/aabanehsan/promptprobe)** | LLM red-teaming CLI: prompt injection, tool abuse and RAG poisoning tests, plugins, SARIF, CI gating, local dashboard | Python, httpx |
 | **[grc-mapper](https://github.com/aabanehsan/grc-mapper)** | Maps security findings to NIST CSF 2.0, ISO 27001 and SOC 2 controls | Python |
-| **[redvblue-lab](https://github.com/aabanehsan/redvblue-lab)** | Open-source red vs blue range, early stage: the scoring engine is done, scenario packs are next | Python |
+| **[redvblue-lab](https://github.com/aabanehsan/redvblue-lab)** | Open-source red vs blue range, in progress: scoring engine, Linux scenario pack with hardening playbook, benign ATT&CK-tagged emulator | Python |
 | **[vulnscan](https://github.com/aabanehsan/vulnscan)** | Multi-stage web vulnerability scanner for OWASP Top 10 issues | Python, Flask |
 | **[security-notes](https://github.com/aabanehsan/security-notes)** | Pentest methodology, cheatsheets and report templates | MkDocs |
 | **[recruitly](https://github.com/aabanehsan/recruitly)** | Recruiting tracker for student orgs | Python |

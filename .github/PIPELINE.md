@@ -34,3 +34,7 @@ Core repos: grc-mapper (empty, needs first commit), security-notes- (empty), rec
 | Existing before the plan (recruitly) | 0 | 1 | 1 |
 
 Running total: 3 of 80. Target split 70/30.
+
+## Profile README
+
+- 2026-12-19: daily heatmap generator and workflow added (`scripts/gen_heatmap.py`, `update-profile-art.yml`); project table refreshed to match promptprobe v0.5+ and redvblue-lab. Still to do: `ls ~/projects --all` collapsible list grouped by category once more repos exist.
