@@ -7,7 +7,7 @@ Year plan: Nov 24 2026 to Nov 24 2027. Target about 80 public repos, roughly 70%
 | # | Repo | Milestone now | Next milestone | Last touched | Status |
 |---|---|---|---|---|---|
 | 1 | promptprobe | v0.5 feature-complete (plugins, generators, multi-turn strategies, RAG suite, tool results on openai/ollama/anthropic/gemini); v0.6 nearly done: `promptprobe history` and `promptprobe serve` (local read-only dashboard) shipped | v0.5/v0.6 release tag, then publish the Action to the Marketplace, then v0.7 ideas (agent loops, SARIF polish) | 2026-12-17 | in progress |
-| 2 | redvblue-lab | v0.2 feature-complete; v0.3 emulator shipped (`rvb emulate`: read-only, ATT&CK-tagged HTTP GET, flag capture, TCP banner and single SSH login steps, private-address-only, linux-basic playbook with tests and CI) | v0.2 and v0.3 release tags (needs Aaban to confirm CI is green), then v0.4 Elastic telemetry | 2026-12-22 | in progress |
+| 2 | redvblue-lab | v0.2 feature-complete; v0.3 emulator shipped (`rvb emulate`: read-only, ATT&CK-tagged HTTP GET, flag capture, TCP banner and single SSH login steps, private-address-only, linux-basic playbook with tests and CI) | v0.2 and v0.3 release tags (needs Aaban to confirm CI is green), then v0.4 Elastic telemetry (log detector `rvb detect` with web rules shipped; next sshd rules, then the Elastic compose profile) | 2026-12-23 | in progress |
 | 3 | iam-pathfinder | not started | v0.1 policy parser and permission graph | - | waiting for repo |
 | 4 | detectlab | not started | v0.1 Sigma-style rule engine over JSON logs | - | waiting for repo |
 | 5 | breachlaw-atlas | not started | v0.1 dataset schema and first 10 states, sourced | - | waiting for repo |
